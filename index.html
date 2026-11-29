@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sher The King™</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1803385257589127');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1803385257589127&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+body{ background:#f8f8f8; font-family: Arial, sans-serif; }
+.main-card{ background:#fff; box-shadow: 0 20px 50px rgba(0,0,0,.10); }
+.logo-circle{ box-shadow: 0 15px 30px #ff000040, 0 0 0 5px #fff, 0 0 0 8px #ff000022; }
+.join-btn{ background: linear-gradient(90deg, #e60023, #ff1e1e, #ff4d4d); box-shadow: 0 10px 25px #ff000040; }
+.badge{ background:#ffe8e8; }
+</style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-4">
+
+<div class="main-card w-full max-w-[420px] rounded-[28px] px-6 pt-10 pb-6 text-center relative">
+
+  <div class="relative w-[150px] h-[150px] mx-auto">
+    <div class="logo-circle w-full h-full rounded-full overflow-hidden">
+      <img src="tiger.jpg" class="w-full h-full object-cover" alt="Sher The King">
+    </div>
+    <div class="absolute -right-1 bottom-2 w-[38px] h-[38px] bg-[#e60023] rounded-full border-[3px] border-white flex items-center justify-center shadow-lg">
+      <span class="text-white text-[16px]">✈️</span>
+    </div>
+  </div>
+
+  <p class="text-[#e60023] font-bold tracking-[3px] text-[12px] mt-7">SHER THE KING OFFICIAL COMMUNITY</p>
+
+  <h1 class="text-[32px] font-black text-black tracking-wide mt-2">SHER THE KING</h1>
+
+  <div class="badge inline-flex items-center gap-2 px-5 py-2 rounded-full mt-4">
+    <span>👥</span>
+    <span class="text-[14px] font-bold text-[#b00000]">25K+ &nbsp; subscribers</span>
+  </div>
+
+  <p class="text-black font-bold text-[16px] leading-[1.6] mt-5">
+    Explore Daily Updates & Real Work -<br>Join Our Community
+  </p>
+
+  <a href="https://t.me/+ko-4R41prG8yODU1" onclick="fbq('track', 'Subscribe');" class="join-btn w-full rounded-full py-4 mt-6 flex items-center justify-between px-6 text-white font-bold text-[19px]">
+    <span>✈️</span>
+    <span>Join on Telegram</span>
+    <span>→</span>
+  </a>
+
+  <div class="flex items-center justify-center gap-2 mt-4">
+    <span class="w-2 h-2 bg-red-600 rounded-full animate-ping"></span>
+    <p class="text-[12px] text-gray-500 font-bold">Auto Joining in <span id="count" class="text-[#e60023]">50</span> sec... Hurry 🔥</p>
+  </div>
+
+  <div class="border-t border-gray-100 mt-5 pt-4">
+    <p class="text-gray-400 text-[11px] tracking-[1.5px]">For Learning & Community Updates Only</p>
+    <p class="text-gray-400 text-[11px] mt-1">Ads managed by <b class="text-gray-600">Luckyy5658 Luccky</b></p>
+  </div>
+
+</div>
+
+<script>
+let time = 50;
+let link = "https://t.me/+ko-4R41prG8yODU1";
+setInterval(()=>{
+  time--;
+  if(time < 0) time = 0;
+  document.getElementById('count').innerText = time;
+  if(time === 0){ window.location.href = link; }
+}, 1000);
+</script>
+</body>
+</html>
